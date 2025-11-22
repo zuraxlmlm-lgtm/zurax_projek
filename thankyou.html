@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terima Kasih | ZURAX LITMATCH</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top left, #0e0020, #000);
+      color: #fff;
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      text-align: center;
+      position: relative;
+    }
+
+    /* Background Glow */
+    .glow {
+      position: absolute;
+      width: 700px;
+      height: 700px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(122,0,255,0.6), transparent 70%);
+      filter: blur(180px);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      animation: pulse 6s infinite alternate;
+      z-index: 0;
+    }
+
+    @keyframes pulse {
+      0% { transform: translate(-50%, -50%) scale(1); opacity: 0.7; }
+      100% { transform: translate(-50%, -50%) scale(1.4); opacity: 0.3; }
+    }
+
+    /* Partikel neon */
+    .particle {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: radial-gradient(circle, #00d4ff, transparent);
+      border-radius: 50%;
+      opacity: 0.8;
+      animation: float 8s infinite linear;
+      z-index: 1;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-120vh) translateX(40vw) scale(0.5); opacity: 0; }
+    }
+
+    /* Chakra api ungu */
+    .chakra-fire {
+      position: absolute;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(170,0,255,0.7), rgba(100,0,255,0.2), transparent 75%);
+      filter: blur(60px);
+      bottom: 0;
+      right: 10px;
+      animation: firePulse 1.7s infinite alternate;
+      z-index: 1;
+    }
+
+    @keyframes firePulse {
+      0% { transform: scale(1); opacity: 0.6; }
+      100% { transform: scale(1.3); opacity: 1; }
+    }
+
+    /* Teks + konten */
+    h1 {
+      font-size: 2.4rem;
+      color: #00ffa6;
+      text-shadow: 0 0 25px #00ffa6;
+      z-index: 2;
+      animation: fadeInDown 1.5s;
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    p {
+      color: #dcdcdc;
+      max-width: 600px;
+      z-index: 2;
+      animation: fadeInUp 1.8s;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .contact-box {
+      margin-top: 30px;
+      padding: 20px 25px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      border: 1px solid #7f00ff;
+      box-shadow: 0 0 25px rgba(160, 100, 255, 0.4);
+      z-index: 2;
+      animation: fadeIn 2s;
+    }
+
+    .wa-btn, .finish-btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 25px;
+      border-radius: 10px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .wa-btn {
+      background: linear-gradient(90deg, #25d366, #128c7e);
+      color: #fff;
+    }
+
+    .finish-btn {
+      background: linear-gradient(90deg, #7f00ff, #d400ff);
+      color: white;
+      box-shadow: 0 0 15px #a200ff;
+    }
+
+    .finish-btn:hover {
+      transform: scale(1.07);
+      box-shadow: 0 0 30px #d400ff;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 15px;
+      z-index: 2;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- SOUND -->
+  <audio autoplay>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_1d4c4c74d2.mp3?filename=space-whoosh-102202.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- BACKGROUND GLOW -->
+  <div class="glow"></div>
+
+  <!-- PARTIKEL NEON -->
+  <script>
+    for (let i = 0; i < 30; i++) {
+      const p = document.createElement('div');
+      p.classList.add('particle');
+      p.style.left = Math.random() * 100 + 'vw';
+      p.style.top = Math.random() * 100 + 'vh';
+      p.style.animationDuration = 5 + Math.random() * 6 + 's';
+      document.body.appendChild(p);
+    }
+  </script>
+
+  <!-- CHAKRA TANPA GAMBAR -->
+  <div class="chakra-fire"></div>
+
+  <!-- ✨ TEKS UTAMA -->
+  <h1>✅ Terima Kasih Telah Melakukan Pembelian!</h1>
+  <p>Pesanan kamu telah kami terima. Silakan lakukan pembayaran melalui rekening atau e-wallet di bawah.</p>
+
+  <p>
+    💳 <b>SeaBank:</b> 901588447160 (KHA**** RAS**)<br>
+  </p>
+
+  <!-- ✨ KONTAK ADMIN -->
+  <div class="contact-box">
+    <h3>Jika Ada Kendala Hubungi Admin:</h3>
+
+    <a href="https://wa.me/62895406582612" target="_blank" class="wa-btn">
+      💬 Chat Admin
+    </a>
+
+    <!-- 🔥 FITUR: SELESAIKAN TRANSAKSI -->
+    <button class="finish-btn" onclick="window.location.href='minta-kode-apk.html'">
+      ✔ Selesaikan Transaksi
+    </button>
+  </div>
+
+  <footer>
+    © 2025 <span>ZURAX LITMATCH</span> | Semua Hak Dilindungi
+  </footer>
+
+</body>
+</html>
